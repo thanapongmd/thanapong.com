@@ -1140,6 +1140,7 @@ footer .legal .cc-open{background:none;border:0;padding:0;color:inherit;font:inh
     var h=a.getAttribute('href');
     if(/^tel:/.test(h)){ev('phone_call',{hospital:HOSP[h.replace(/\D/g,'')]||'other',method:'call',link_location:where(a)})}
     else if(/google\.[a-z.]+\/maps/.test(h)){ev('get_directions',{hospital:hospFromMap(h),link_location:where(a)})}
+    else if(/iolatlas\.com\/patients/.test(h)){ev('lens_page_click',{link_location:where(a),page_language:/\/th\//.test(h)?'th':'en'})}
     else if(/iolatlas\.com/.test(h)){ev('iol_atlas_click',{link_location:where(a)})}
     else if(h==='#clinics'||h==='#book'){ev('clinic_hours_click',{link_location:where(a)})}
   },true);
@@ -1163,7 +1164,7 @@ footer .legal .cc-open{background:none;border:0;padding:0;color:inherit;font:inh
   });
   // YouTube tour (embedded): counts a tap on the player as a play
   var yt=[].slice.call(document.querySelectorAll('iframe[src*="youtube"]'));
-  window.addEventListener('blur',function(){var f=document.activeElement;if(yt.indexOf(f)>-1&&!f._t){f._t=1;ev('video_start',{video_title:'IOL Optics Atlas tour (YouTube)',video_provider:'youtube'})}});
+  window.addEventListener('blur',function(){var f=document.activeElement;if(yt.indexOf(f)>-1&&!f._t){f._t=1;ev('video_start',{video_title:(f.getAttribute('title')||'YouTube').replace(/ \(YouTube\)$/,''),video_provider:'youtube'})}});
 })();
 </script>
 <!--ga:end-->
