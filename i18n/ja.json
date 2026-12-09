@@ -232,9 +232,6 @@
  "For patients · Try it": "患者さん向け · 体験してみる",
  "Which Lens Suits Me?": "どのレンズが自分に合う？",
  "Planning cataract surgery? See a night drive, an office and a dinner through each type of lens implant, side by side with a standard lens, with the good points and trade-offs in plain words.": "白内障手術をお考えですか？夜の運転、オフィス、夕食の場面を、眼内レンズの種類ごとに標準レンズと並べて見比べられます。長所と短所もわかりやすい言葉で説明しています。",
- "Standard": "標準",
- "Standard-plus": "標準プラス",
- "Extended range": "焦点深度拡張型",
  "Multifocal": "多焦点",
  "Astigmatism (toric)": "乱視矯正（トーリック）",
  "<a class=\"btn btn-primary\" href=\"https://iolatlas.com/patients/\" target=\"_blank\" rel=\"noopener\">Try it now →</a> <a class=\"btn btn-ghost\" href=\"https://iolatlas.com/patients/th/\" target=\"_blank\" rel=\"noopener\" lang=\"th\">ภาษาไทย</a>": "<a class=\"btn btn-primary\" href=\"https://iolatlas.com/patients/\" target=\"_blank\" rel=\"noopener\">今すぐ試す →</a> <a class=\"btn btn-ghost\" href=\"https://iolatlas.com/patients/th/\" target=\"_blank\" rel=\"noopener\" lang=\"th\">ภาษาไทย</a>",
@@ -246,5 +243,8 @@
  "Eighteen interactive pages, computed in the browser: lenses classified by optical principle and depth of field, simulated defocus curves, optical bench, night halos, toric alignment, biometers and IOL formulas. Every value is linked to its source and graded by level of evidence. A Simulation Room shows night scenes through each lens design, and the video series <i>IOL Optics in 60 Seconds</i> explains one idea at a time.": "ブラウザ上で計算される18のインタラクティブなページ：光学原理と焦点深度によるレンズ分類、デフォーカスカーブのシミュレーション、光学ベンチ、夜間のハロー、トーリック軸合わせ、バイオメーター、IOL計算式。すべての数値に出典が示され、エビデンスレベルで分類されています。シミュレーションルーム（Simulation Room）では各レンズデザインを通した夜景を表示し、動画シリーズ <i>IOL Optics in 60 Seconds</i> では一度に一つのテーマを解説します。",
  "Built for teaching, with a Present mode for lecture slides. It is not a substitute for manufacturer bench data or clinical trials. The doctor pages are not meant for patients to choose a lens; patients have their own page, <a href=\"#lens-try\">Which Lens Suits Me?</a>": "教育用に作られており、講義スライド用のプレゼンテーション（Present）モードを備えています。メーカーの光学ベンチデータや臨床試験に代わるものではありません。医師向けのページは患者さんがレンズを選ぶためのものではなく、患者さんには専用ページ「<a href=\"#lens-try\">どのレンズが自分に合う？</a>」があります。",
  "<b>40</b>IOL models": "<b>40</b>機種の眼内レンズ",
- "<b>39</b>IOL formulas": "<b>39</b>種類のIOL計算式"
+ "<b>39</b>IOL formulas": "<b>39</b>種類のIOL計算式",
+ "Standard (monofocal)": "標準（単焦点）",
+ "Standard-plus (enhanced monofocal)": "標準プラス（強化型単焦点）",
+ "Extended range (EDOF)": "焦点深度拡張型（EDOF）"
 }

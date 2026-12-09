@@ -232,9 +232,6 @@
  "For patients · Try it": "สำหรับผู้ป่วย · ลองดูได้เลย",
  "Which Lens Suits Me?": "เลนส์แบบไหนเหมาะกับฉัน?",
  "Planning cataract surgery? See a night drive, an office and a dinner through each type of lens implant, side by side with a standard lens, with the good points and trade-offs in plain words.": "กำลังจะผ่าตัดต้อกระจกใช่ไหม? ลองดูภาพการขับรถตอนกลางคืน การทำงานในออฟฟิศ และมื้อค่ำ ผ่านเลนส์แก้วตาเทียมแต่ละชนิด เทียบเคียงกับเลนส์ระยะเดียว พร้อมข้อดีและข้อจำกัดในภาษาที่เข้าใจง่าย",
- "Standard": "ระยะเดียว",
- "Standard-plus": "ระยะเดียวแบบเสริม",
- "Extended range": "ขยายช่วงระยะการมองเห็น",
  "Multifocal": "หลายระยะ",
  "Astigmatism (toric)": "แก้สายตาเอียง (โทริค)",
  "<a class=\"btn btn-primary\" href=\"https://iolatlas.com/patients/\" target=\"_blank\" rel=\"noopener\">Try it now →</a> <a class=\"btn btn-ghost\" href=\"https://iolatlas.com/patients/th/\" target=\"_blank\" rel=\"noopener\" lang=\"th\">ภาษาไทย</a>": "<a class=\"btn btn-primary\" href=\"https://iolatlas.com/patients/th/\" target=\"_blank\" rel=\"noopener\">ลองเลย →</a> <a class=\"btn btn-ghost\" href=\"https://iolatlas.com/patients/\" target=\"_blank\" rel=\"noopener\" lang=\"en\">English</a>",
@@ -246,5 +243,8 @@
  "Eighteen interactive pages, computed in the browser: lenses classified by optical principle and depth of field, simulated defocus curves, optical bench, night halos, toric alignment, biometers and IOL formulas. Every value is linked to its source and graded by level of evidence. A Simulation Room shows night scenes through each lens design, and the video series <i>IOL Optics in 60 Seconds</i> explains one idea at a time.": "หน้าเชิงโต้ตอบ 18 หน้า คำนวณในเบราว์เซอร์: การจำแนกเลนส์ตามหลักการทางทัศนศาสตร์และช่วงความชัดลึก การจำลองกราฟ defocus curve แท่นทดสอบทางแสง (optical bench) แสงกระจายรอบดวงไฟยามกลางคืน (halo) การจัดแนวเลนส์ toric เครื่อง biometer และสูตรคำนวณเลนส์ ทุกค่ามีแหล่งอ้างอิงกำกับและจัดตามระดับของหลักฐาน (level of evidence) ห้องจำลอง (Simulation Room) แสดงภาพฉากกลางคืนผ่านเลนส์แต่ละแบบ และวิดีโอชุด <i>IOL Optics in 60 Seconds</i> อธิบายทีละประเด็น",
  "Built for teaching, with a Present mode for lecture slides. It is not a substitute for manufacturer bench data or clinical trials. The doctor pages are not meant for patients to choose a lens; patients have their own page, <a href=\"#lens-try\">Which Lens Suits Me?</a>": "สร้างขึ้นเพื่อการสอน มีโหมด Present สำหรับใช้เป็นสไลด์บรรยาย ไม่สามารถใช้แทนข้อมูลจากการทดสอบบน optical bench ของผู้ผลิตหรือการทดลองทางคลินิกได้ หน้าสำหรับแพทย์ไม่ได้มีไว้ให้ผู้ป่วยใช้เลือกเลนส์ด้วยตนเอง สำหรับผู้ป่วยมีหน้าแยกคือ <a href=\"#lens-try\">เลนส์แบบไหนเหมาะกับฉัน?</a>",
  "<b>40</b>IOL models": "<b>40</b>รุ่นเลนส์แก้วตาเทียม",
- "<b>39</b>IOL formulas": "<b>39</b>สูตรคำนวณเลนส์"
+ "<b>39</b>IOL formulas": "<b>39</b>สูตรคำนวณเลนส์",
+ "Standard (monofocal)": "ระยะเดียว (โมโนโฟคอล)",
+ "Standard-plus (enhanced monofocal)": "ระยะเดียวแบบเสริม (เอนฮานซ์ โมโนโฟคอล)",
+ "Extended range (EDOF)": "ขยายช่วงระยะการมองเห็น (EDOF)"
 }

@@ -232,9 +232,6 @@
  "For patients · Try it": "Für Patientinnen und Patienten · Ausprobieren",
  "Which Lens Suits Me?": "Welche Linse passt zu mir?",
  "Planning cataract surgery? See a night drive, an office and a dinner through each type of lens implant, side by side with a standard lens, with the good points and trade-offs in plain words.": "Steht eine Kataraktoperation an? Sehen Sie eine Nachtfahrt, ein Büro und ein Abendessen durch jede Art von Kunstlinse, direkt neben einer Standardlinse, mit Vorteilen und Nachteilen in einfachen Worten.",
- "Standard": "Standard",
- "Standard-plus": "Standard-plus",
- "Extended range": "Erweiterter Sehbereich",
  "Multifocal": "Multifokal",
  "Astigmatism (toric)": "Astigmatismus (torisch)",
  "<a class=\"btn btn-primary\" href=\"https://iolatlas.com/patients/\" target=\"_blank\" rel=\"noopener\">Try it now →</a> <a class=\"btn btn-ghost\" href=\"https://iolatlas.com/patients/th/\" target=\"_blank\" rel=\"noopener\" lang=\"th\">ภาษาไทย</a>": "<a class=\"btn btn-primary\" href=\"https://iolatlas.com/patients/\" target=\"_blank\" rel=\"noopener\">Jetzt ausprobieren →</a> <a class=\"btn btn-ghost\" href=\"https://iolatlas.com/patients/th/\" target=\"_blank\" rel=\"noopener\" lang=\"th\">ภาษาไทย</a>",
@@ -246,5 +243,8 @@
  "Eighteen interactive pages, computed in the browser: lenses classified by optical principle and depth of field, simulated defocus curves, optical bench, night halos, toric alignment, biometers and IOL formulas. Every value is linked to its source and graded by level of evidence. A Simulation Room shows night scenes through each lens design, and the video series <i>IOL Optics in 60 Seconds</i> explains one idea at a time.": "Achtzehn interaktive Seiten, im Browser berechnet: Linsen nach optischem Prinzip und Tiefenschärfe klassifiziert, simulierte Defokuskurven, optische Bank, Halos bei Nacht, Achsausrichtung torischer Linsen, Biometer und IOL-Formeln. Jeder Wert ist mit seiner Quelle verknüpft und nach Evidenzgrad eingestuft. Ein Simulationsraum zeigt Nachtszenen durch jedes Linsendesign, und die Videoreihe <i>IOL Optics in 60 Seconds</i> erklärt jeweils ein Thema.",
  "Built for teaching, with a Present mode for lecture slides. It is not a substitute for manufacturer bench data or clinical trials. The doctor pages are not meant for patients to choose a lens; patients have their own page, <a href=\"#lens-try\">Which Lens Suits Me?</a>": "Für die Lehre entwickelt, mit einem Präsentationsmodus für Vortragsfolien. Der Atlas ersetzt weder die Messdaten der Hersteller von der optischen Bank noch klinische Studien. Die Seiten für Ärztinnen und Ärzte sind nicht dafür gedacht, dass Patientinnen und Patienten damit eine Linse auswählen; für sie gibt es eine eigene Seite: <a href=\"#lens-try\">Welche Linse passt zu mir?</a>",
  "<b>40</b>IOL models": "<b>40</b>IOL-Modelle",
- "<b>39</b>IOL formulas": "<b>39</b>IOL-Formeln"
+ "<b>39</b>IOL formulas": "<b>39</b>IOL-Formeln",
+ "Standard (monofocal)": "Standard (monofokal)",
+ "Standard-plus (enhanced monofocal)": "Standard-plus (erweitert monofokal)",
+ "Extended range (EDOF)": "Erweiterter Sehbereich (EDOF)"
 }
