@@ -1,5 +1,5 @@
 import json,re,os,sys
-d=os.path.dirname(os.path.abspath(__file__));site=os.path.join(d,'..','site','index.html')
+d=os.path.dirname(os.path.abspath(__file__));site=os.path.join(d,'..','index.html')
 s=open(site).read()
 sel=open(os.path.join(d,'sel.js')).read();sel=sel[sel.index('['):sel.rindex(']')+1]
 en=json.load(open(os.path.join(d,'en.json')))
