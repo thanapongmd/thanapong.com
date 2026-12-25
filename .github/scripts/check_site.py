@@ -21,8 +21,10 @@ problems += [f"missing file: {u}" for u in sorted(local) if not (ROOT / u).is_fi
 # 2. The translations in the page must match i18n/, with nothing left untranslated.
 page = json.loads(re.search(r'id="i18n-data">(.*?)</script>', html, re.S).group(1))
 english = json.loads((ROOT / "i18n/en.json").read_text())
+extra = json.loads((ROOT / "i18n/extra.json").read_text())
 for lang in ("th", "zh", "de", "ja"):
     source = json.loads((ROOT / f"i18n/{lang}.json").read_text())
+    source.update(extra.get(lang, {}))
     for text in english:
         if not source.get(text):
             problems.append(f"{lang}: no translation for: {text[:70]}")
